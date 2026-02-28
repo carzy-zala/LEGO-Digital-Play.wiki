@@ -4,9 +4,9 @@
 <p>This pipeline uses two publicly available, free datasets. Both are downloaded automatically on first run.</p>
 <hr>
 <h2>Source 1 — LDraw</h2>
-<p><strong>URL:</strong> https://library.ldraw.org<br>
-<strong>Download:</strong> https://library.ldraw.org/library/updates/complete.zip<br>
-<strong>Size:</strong> ~170MB (zip), ~400MB extracted<br>
+<p><strong>URL:</strong> https://library.ldraw.org
+<strong>Download:</strong> https://library.ldraw.org/library/updates/complete.zip
+<strong>Size:</strong> ~170MB (zip), ~400MB extracted
 <strong>License:</strong> CC BY 4.0</p>
 <h3>What It Is</h3>
 <p>LDraw is a community-maintained open standard for LEGO CAD programs. It contains 3D geometry files for every official LEGO part ever produced — over 10,000 parts in total.</p>
